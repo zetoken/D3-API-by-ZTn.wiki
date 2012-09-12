@@ -6,6 +6,7 @@ This project, dedicated to the game Diablo 3, is divided into 2 parts:
 * **D3 Profile Explorer**: a GUI application allowing to retrieve profile datas and show all of them in a tree.
 
 An example project (D3 API example) shows the API in action.
+[See it in action](D3-API-by-ZTn-in-action).
 
 For now, the following API functions are available:
 * Get career from a battle tag
