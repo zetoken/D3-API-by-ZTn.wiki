@@ -2,7 +2,18 @@ Welcome to the D3-API-by-ZTn wiki!
 
 This project, dedicated to the game Diablo 3, is divided into 2 parts:
 
-* **D3 API by ZTn**: an API object oriented written in C# allowing to retrieve Diablo 3 profile information from blizzard site
+* **D3 API by ZTn**: an object oriented API written in C# allowing to retrieve Diablo 3 profile information from blizzard site
 * **D3 Profile Explorer**: a GUI application allowing to retrieve profile datas and show them in a tree.
+
+An example project (D3 API example) shows the API in action.
+
+For now, the following API functions are available:
+* Get career from a battle tag
+* Get hero informations
+* Get Item informations
+
+On the to do list:
+* Get pictures
+* Implement a cache mechanism for offline use
 
 Be free to comment, review and use this tools!
