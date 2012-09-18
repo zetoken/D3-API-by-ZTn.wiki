@@ -9,7 +9,7 @@ This project, dedicated to the game Diablo 3, is divided into 2 parts:
 
 An example project (D3 API example) shows the API in action.
 
-[See a simple demonstration](D3-API-by-ZTn-in-action) of the API.
+[See a simple demonstration](wiki/D3-API-by-ZTn-in-action) of the API.
 
 For now, the following API functions are available:
 * Get career from a battle tag
