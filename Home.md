@@ -15,10 +15,10 @@ For now, the following API functions are available:
 * Get career from a battle tag
 * Get hero informations
 * Get Item informations
+* Cache mechanism for offline use
 
 On the to do list:
 * Get pictures
-* Implement a cache mechanism for offline use
 * Small user guide for D3 Profile Explorer ?
 
 Be free to comment, review and use this tools!
