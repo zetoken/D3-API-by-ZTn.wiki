@@ -20,5 +20,6 @@ For now, the following API functions are available:
 On the to do list:
 * Get pictures
 * Small user guide for D3 Profile Explorer ?
+* DPS/... calculator (work in progress)
 
 Be free to comment, review and use this tools!
