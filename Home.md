@@ -16,10 +16,11 @@ For now, the following API functions are available:
 * Get hero informations
 * Get Item informations
 * Cache mechanism for offline use
+* DPS calculator
 
 On the to do list:
 * Get pictures
 * Small user guide for D3 Profile Explorer ?
-* DPS/... calculator (work in progress)
+* ... lot of ideas!
 
 Be free to comment, review and use this tools!
