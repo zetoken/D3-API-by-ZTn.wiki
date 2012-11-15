@@ -18,6 +18,8 @@ For now, the following API functions are available:
 * Cache mechanism for offline use
 * DPS calculator
 
+* Android application based on this API/calculator is being developped ([D3 Android by ZTn](https://github.com/zetoken/D3-Android-by-ZTn))
+
 On the to do list:
 * Get pictures
 * Small user guide for D3 Profile Explorer ?
