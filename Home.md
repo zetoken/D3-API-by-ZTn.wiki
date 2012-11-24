@@ -26,6 +26,6 @@ For now, the following API functions are available:
 On the to do list:
 * Write a documentation for the API !
 * Small user guide for D3 Profile Explorer ?
-* ... lot of ideas!
+* ... lot of ideas (and not enough time :p )!
 
 Be free to comment, review and use this tools!
