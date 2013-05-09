@@ -16,16 +16,18 @@ For now, the following API functions are available:
 * Get hero informations
 * Get Item informations
 * Cache mechanism for offline use
-* DPS, defense calculator
+* DPS, HP, defense and various stats calculator
 * Skill bonuses are taken into account (those I think are most used, it's easy to implement others)
-* Icons can be downloaded
+* Icons can be downloaded (from skills and items)
 * Set items and bonuses are taken into account
 
-* Android application based on this API/calculator is being developped ([D3 Android by ZTn](https://github.com/zetoken/D3-Android-by-ZTn))
+* Android application based on this API/calculator is being developed ([D3 Android by ZTn](https://github.com/zetoken/D3-Android-by-ZTn))
 
 On the to do list:
 * Write a documentation for the API !
 * Small user guide for D3 Profile Explorer ?
-* ... lot of ideas (and not enough time :p )!
+* User friendly application
+* Save and load edited items
+* ... and more (and not enough time :p )!
 
 Be free to comment, review and use this tools!
