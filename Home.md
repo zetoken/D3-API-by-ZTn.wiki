@@ -1,9 +1,11 @@
 Welcome to the D3-API-by-ZTn wiki!
 
-This project, dedicated to the game Diablo 3, is divided into 2 parts:
+This project, dedicated to the game Diablo 3, is divided into 4 parts:
 
-* **D3 API by ZTn**: an object oriented API written in C# allowing to retrieve Diablo 3 profile information from blizzard site
+* **D3 API by ZTn**: an object oriented API written in C# allowing to retrieve Diablo 3 profile information from blizzard site.
+* **D3 Calculator Library**: a library allowing to compute DPS, hit points, etc from worn items
 * **D3 Profile Explorer**: a GUI application allowing to retrieve profile datas and show all of them in a tree.
+* **D3 Calculator**: a GUI plugin allowing to view and edit worn items of heroes and followers and to compute final characteristics.
 
 (Note: in D3 Profile Explorer, right clicking on underline nodes allows to retrieve more detailed informations.)
 
