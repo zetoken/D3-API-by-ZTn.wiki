@@ -10,6 +10,8 @@ This project, dedicated to the game Diablo 3, is divided into 5 parts:
 
 (Note: in D3 Profile Explorer, right clicking on underline nodes allows to retrieve more detailed informations.)
 
+[See some screenshots](wiki/Screenshots) of the applications.
+
 An example project (D3 API example) shows the API in action.
 
 [See a simple demonstration](wiki/D3-API-by-ZTn-in-action) of the API.
